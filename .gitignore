@@ -1,0 +1,9 @@
+data/
+checkpoints/
+results/
+__pycache__/
+*.pt
+*.pth
+*.tar
+*.npy
+docs/references/
